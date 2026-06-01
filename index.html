@@ -1,0 +1,1581 @@
+<!DOCTYPE html>
+<html lang="es"><!-- Basic -->
+<head>
+<meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- Mobile Metas -->
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+     <!-- Site Metas -->
+    <title>PharmaE&M tu salud cerca de ti</title>
+    <meta name="keywords" content="">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <!-- Site Icons -->
+    <link rel="shortcut icon" href="images/cruzph.png" type="image/x-icon">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Pogo Slider CSS -->
+    <link rel="stylesheet" href="css/pogo-slider.min.css">
+<!-- Site CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Responsive CSS -->
+    <link rel="stylesheet" href="css/responsive.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/custom.css">
+    <style>
+
+/* ================= MODO OSCURO ================= */
+
+body.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+/* Secciones */
+body.dark-mode .services-box,
+body.dark-mode .about-box,
+body.dark-mode .gallery-box,
+body.dark-mode .team-box,
+body.dark-mode .blog-box,
+body.dark-mode .appointment-main,
+body.dark-mode .contact-box,
+body.dark-mode .footer-box {
+    background-color: #1e1e1e !important;
+    color: white;
+}
+
+/* Tarjetas */
+body.dark-mode .serviceBox,
+body.dark-mode .blog-inner,
+body.dark-mode .well-block,
+body.dark-mode .box-gallery,
+body.dark-mode .our-team {
+    background-color: #2b2b2b;
+    color: white;
+}
+
+/* Textos */
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode p,
+body.dark-mode a,
+body.dark-mode span,
+body.dark-mode li {
+    color: white !important;
+}
+
+/* Inputs */
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select {
+    background-color: #333;
+    color: white;
+    border: 1px solid #555;
+}
+
+/* Navbar */
+body.dark-mode .top-header {
+    background-color: #000 !important;
+}
+
+/* Carrito */
+body.dark-mode .cart-sidebar {
+    background-color: #1f1f1f;
+    color: white;
+}
+
+/* Chatbot */
+body.dark-mode #chat-window {
+    background-color: #1f1f1f;
+    color: white;
+}
+
+</style>
+
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+      <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+</head>
+<body id="home" data-spy="scroll" data-target="#navbar-wd" data-offset="98">
+
+<!-- LOADER -->
+     <!-- <div id="preloader">
+<div class="loader">
+<img src="images/preloader.gif" alt="" />
+</div>
+    </div>end loader -->
+    <!-- END LOADER -->
+
+
+<!-- Start header -->
+<header class="top-header">
+<nav class="navbar header-nav navbar-expand-lg">
+            <div class="container">
+<a class="navbar-brand" href="index.html"> <img src="images/LogoPH.png" alt="Pharma E&M"></a>
+<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-wd" aria-controls="navbar-wd" aria-expanded="false" aria-label="Toggle navigation">
+<span></span>
+<span></span>
+<span></span>
+</button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbar-wd">
+                    <ul class="navbar-nav">
+                        <li><a class="nav-link active" href="#home">Hogar</a></li>
+                        <li><a class="nav-link" href="#about">Nosotros</a></li>
+                        <li><a class="nav-link" href="#services">Servicios</a></li>
+                        <li><a class="nav-link" href="#products">Productos</a></li>
+                        <li><a class="nav-link" href="#team">Personal</a></li>
+                        <li><a class="nav-link" href="#blog">Blog</a></li>
+                        <li><a class="nav-link" href="#appointment">Cita</a></li>
+                        <li><a class="nav-link" href="#contact">Contacto</a></li>
+<li class="nav-item">
+    <button id="dark-mode-toggle"
+            style="
+            background:none;
+            border:none;
+            color:white;
+            font-size:20px;
+            cursor:pointer;
+            margin-left:10px;">
+        🌙
+    </button>
+</li>
+<li class="nav-item">
+    <a href="#" id="cart-icon" class="nav-link" style="position:relative;">
+        <i class="fa fa-shopping-cart fa-lg"></i>
+        <span id="cart-count" class="badge" style="position:absolute; top:-8px; right:-8px; background:#FF6B00; color:white; border-radius:50%; padding:2px 6px; font-size:12px;">0</span>
+    </a>
+</li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+</header>
+<!-- End header -->
+
+<!-- Start Banner -->
+<div class="ulockd-home-slider">
+<div class="container-fluid">
+<div class="row">
+<div class="pogoSlider" id="js-main-slider">
+<div class="pogoSlider-slide" data-transition="fade" data-duration="1500" style="background-image:url(images/slider-01.jpg);">
+<div class="lbox-caption pogoSlider-slide-element">
+<div class="lbox-details">
+<h1>Bienvenidos a Pharma E&M</h1>
+<p>Tú salud más cerca de tí</p>
+<!-- Botón que lleva a la sección de Contacto -->
+<a href="#contact" class="btn">Contáctenos</a>
+</div>
+</div>
+</div>
+<div class="pogoSlider-slide" data-transition="fade" data-duration="1500" style="background-image:url(images/slider-02.jpg);">
+<div class="lbox-caption pogoSlider-slide-element">
+<div class="lbox-details">
+<h1>Contamos con todo lo necesario para tú salud</h1>
+<!-- Botón que lleva a la sección de Contacto -->
+<a href="#contact" class="btn">Contáctenos</a>
+</div>
+</div>
+</div>
+<div class="pogoSlider-slide" data-transition="fade" data-duration="1500" style="background-image:url(images/slider-03.jpg);">
+<div class="lbox-caption pogoSlider-slide-element">
+<div class="lbox-details">
+<h1>Explora nuestros servicios y productos</h1>
+<!-- Botón que lleva a la sección de Contacto -->
+<a href="#contact" class="btn">Contáctenos</a>
+</div>
+</div>
+
+</div>
+</div><!-- .pogoSlider -->
+</div>
+</div>
+</div>
+<!-- End Banner -->
+
+<!-- Start About us -->
+<div id="about" class="about-box">
+<div class="about-a1">
+<div class="container">
+<div class="row">
+<div class="col-lg-12">
+<div class="title-box">
+<h2>About Us</h2>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-lg-12 col-md-12 col-sm-12">
+<div class="row align-items-center about-main-info">
+<div class="col-lg-6 col-md-6 col-sm-12">
+<h2>Bienvenidos a Pharma E&M</h2>
+<p>Nuestra farmacia nació con el propósito de llenar un vacío importante en el barrio: la falta de un lugar cercano y confiable donde atender las necesidades de salud de nuestra comunidad. Al observar que no había suficientes opciones cercanas, decidimos abrir sus puertas para ofrecer medicamentos, productos y servicios esenciales de manera oportuna y accesible. Desde entonces, nuestro compromiso ha sido ser el aliado de la salud de todas las familias del sector, garantizando la disponibilidad de los medicamentos necesarios y brindando un servicio atento, profesional y humano.
+tu salud mas cerca de tí</p>
+</div>
+<div class="col-lg-6 col-md-6 col-sm-12">
+<div class="about-m">
+<ul id="banner">
+<li>
+<img src="images/about-img-01.jpg" alt="">
+</li>
+<li>
+<img src="images/about-img-02.jpg" alt="">
+</li>
+<li>
+<img src="images/about-img-03.jpg" alt="">
+</li>
+<li>
+<img src="images/farley2.png" alt="">
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- End About us -->
+
+<!-- Start Services -->
+<div id="services" class="services-box">
+<div class="container">
+<div class="row">
+<div class="col-lg-12">
+<div class="title-box">
+<h2>Services</h2>
+</div>
+</div>
+</div>
+
+<div class="row">
+<div class="col-lg-12">
+<div class="owl-carousel owl-theme">
+<div class="item">
+<div class="serviceBox">
+<div class="service-icon"><i class="fa fa-medkit"></i></div>
+<h3 class="title">medicamentos</h3>
+<p class="description">
+En nuestra farmacia manejamos todo tipo de medicamentos necesarios para el bienestar de la gente
+</p>
+</div>
+</div>
+<div class="item">
+<div class="serviceBox">
+<div class="service-icon"><i class="fa fa-heartbeat"></i></div>
+<h3 class="title">Glucometria</h3>
+<p class="description">
+La prueba de glucosa en sangre es utilizada para diagnosticar y vigilar la diabetes, ofreciendo un análisis preciso del nivel de azúcar.
+</p>
+</div>
+</div>
+<div class="item">
+<div class="serviceBox">
+<div class="service-icon"><i class="fa fa-heartbeat"></i></div>
+<h3 class="title">Toma de tensión</h3>
+<p class="description">
+Procedimiento médico para medir la fuerza que ejerce la sangre contra las paredes de las arterias al bombear el corazón.
+</p>
+</div>
+</div>
+<div class="item">
+<div class="serviceBox">
+<div class="service-icon"><i class="fa fa-heartbeat"></i></div>
+<h3 class="title">Inyectología</h3>
+<p class="description">
+Enfocamos en la administración segura y técnica de medicamentos, vacunas u otras soluciones directamente en el cuerpo.
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- End Services -->
+<!-- ====================== SECCIÓN PRODUCTOS ====================== -->
+<div id="products" class="services-box" style="background-color: #f9f9f9;">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="title-box">
+                    <h2>Nuestros Productos</h2>
+                    <p>Encuentra los productos de salud más solicitados</p>
+                </div>
+                <!-- BUSCADOR DE PRODUCTOS -->
+<div class="product-search-box">
+    <input type="text"
+           id="product-search"
+           placeholder="🔍 Buscar medicamentos o productos..."
+           onkeyup="searchProducts()">
+</div>
+            </div>
+        </div>
+
+        <div class="row" id="products-grid">
+            <!-- Los 6 productos se generan aquí -->
+        </div>
+    </div>
+</div>
+<!-- ====================== FIN SECCIÓN PRODUCTOS ====================== -->
+<!-- Start Personal -->
+<div id="team" class="team-box">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="title-box">
+                    <h2>Personal</h2>
+                    <p>Conoce a nuestro equipo</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row align-items-center">
+            <!-- Foto con overlay naranja -->
+            <div class="col-lg-5 col-md-6">
+                <div class="our-team">
+                    <div class="pic">
+                        <img src="images/farley.png" alt="Farley Arteaga Sanchez">
+                    </div>
+                    <div class="team-content">
+                        <h3 class="title">Farley Arteaga Sanchez</h3>
+                        <span class="post">Farmacéutica Profesional</span>
+                        <ul class="social">
+                                <li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><i class="fa fa-google-plus" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><i class="fa fa-youtube-play" aria-hidden="true"></i></a></li>
+                            </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Texto descriptivo a la derecha -->
+            <div class="col-lg-7 col-md-6">
+                <h4 style="color: #FF6B00; margin-bottom: 20px;">Farmacéutica Profesional</h4>
+
+                <p style="font-size: 16.5px; line-height: 1.8;">
+                    Farmacéutica titulada con amplia experiencia en atención farmacéutica, dispensación de medicamentos y asesoría personalizada.
+                    Se especializa en el seguimiento de tratamientos para enfermedades crónicas como diabetes, hipertensión y control de dolor.
+                </p>
+
+                <p style="font-size: 16.5px; line-height: 1.8;">
+                    Su compromiso con la salud de la comunidad y su atención cálida y profesional la han convertido en una pieza fundamental
+                    de Pharma E&M. Siempre dispuesta a resolver dudas y brindar la mejor orientación a nuestros clientes.
+                </p>
+
+                <div style="margin-top: 25px;">
+                    <strong>Especialidades:</strong><br>
+                    • Dispensación y asesoría de medicamentos<br>
+                    • Control de glucosa y presión arterial<br>
+                    • Inyectología y vacunación<br>
+                    • Atención personalizada
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- End Personal -->
+
+<!-- Start Blog -->
+<div id="blog" class="blog-box">
+<div class="container">
+<div class="row">
+<div class="col-lg-12">
+<div class="title-box">
+<h2>Blog</h2>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-lg-4 col-md-6 col-sm-12">
+<div class="blog-inner">
+<div class="blog-img">
+<img class="img-fluid" src="images/blog-img-01.jpg" alt="" />
+</div>
+<div class="item-meta">
+<a href="#"><i class="fa fa-comments-o"></i> 5 Comment </a>
+<a href="#"><i class="fa fa-user-o"></i> Admin</a>
+<span class="dti">25 July 2026</span>
+</div>
+<h2>¿Sabías que automedicarse puede ser peligroso?</h2>
+<p>Muchos medicamentos comunes pueden causar efectos secundarios o interactuar con otros tratamientos si se consumen sin orientación. En nuestra farmacia promovemos el uso responsable de medicamentos y la importancia de seguir siempre las indicaciones de un profesional de la salud.</p>
+<a class="new-btn-d br-2" href="#">Read More <i class="fa fa-angle-double-right" aria-hidden="true"></i></a>
+</div>
+</div>
+<div class="col-lg-4 col-md-6 col-sm-12">
+<div class="blog-inner">
+<div class="blog-img">
+<img class="img-fluid" src="images/blog-img-02.jpg" alt="" />
+</div>
+<div class="item-meta">
+<a href="#"><i class="fa fa-comments-o"></i> 5 Comment </a>
+<a href="#"><i class="fa fa-user-o"></i> Admin</a>
+<span class="dti">25 July 2026</span>
+</div>
+<h2>Pequeños hábitos hacen una gran diferencia</h2>
+<p>Dormir bien, mantener una buena hidratación y llevar una alimentación equilibrada ayudan a fortalecer el sistema inmunológico y mejorar tu bienestar. Complementar estos hábitos con controles médicos y productos adecuados puede ayudarte a prevenir enfermedades.</p>
+<a class="new-btn-d br-2" href="#">Read More <i class="fa fa-angle-double-right" aria-hidden="true"></i></a>
+</div>
+</div>
+<div class="col-lg-4 col-md-6 col-sm-12">
+<div class="blog-inner">
+<div class="blog-img">
+<img class="img-fluid" src="images/blog-img-03.jpg" alt="" />
+</div>
+<div class="item-meta">
+<a href="#"><i class="fa fa-comments-o"></i> 5 Comment </a>
+<a href="#"><i class="fa fa-user-o"></i> Admin</a>
+<span class="dti">25 July 2026</span>
+</div>
+<h2>La prevención es la mejor medicina</h2>
+<p>Realizar chequeos periódicos, controlar la presión arterial y monitorear niveles de glucosa permite detectar problemas de salud a tiempo. Mantener un seguimiento constante de tu bienestar ayuda a prevenir complicaciones y mejorar tu calidad de vida. En nuestra farmacia encontrarás productos, asesoría y servicios pensados para cuidar tu salud.</p>
+<a class="new-btn-d br-2" href="#">Read More <i class="fa fa-angle-double-right" aria-hidden="true"></i></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- End Blog -->
+<!-- Start Appointment -->
+<div id="appointment" class="appointment-main">
+<div class="container">
+<div class="row">
+<div class="col-lg-12">
+<div class="title-box">
+<h2>Appointment</h2>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-lg-6 col-md-6">
+<div class="well-block">
+                        <div class="well-title">
+                            <h2>Reserva una cita</h2>
+                        </div>
+                        <form>
+                            <!-- Form start -->
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label class="control-label" for="name">Name</label>
+                                        <input id="name" name="name" type="text" placeholder="Name" class="form-control input-md">
+                                    </div>
+                                </div>
+                                <!-- Text input-->
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label class="control-label" for="email">Email</label>
+                                        <input id="email" name="email" type="text" placeholder="E-Mail" class="form-control input-md">
+                                    </div>
+                                </div>
+                                <!-- Text input-->
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label class="control-label" for="date">Preferred Date</label>
+                                        <input id="date" name="date" type="text" placeholder="Preferred Date" class="form-control input-md">
+                                    </div>
+                                </div>
+                                <!-- Select Basic -->
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label class="control-label" for="time">Preferred Time</label>
+                                        <select id="time" name="time" class="form-control">
+                                            <option value="8:00 to 9:00">8:00 to 9:00</option>
+                                            <option value="9:00 to 10:00">9:00 to 10:00</option>
+                                            <option value="10:00 to 1:00">10:00 to 1:00</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <!-- Select Basic -->
+<div class="col-md-12">
+   <div class="form-group">
+       <label class="control-label" for="appointmentfor">Elije el servicio</label>
+       <select id="appointmentfor" name="appointmentfor" class="form-control">
+           <option value="Medicamentos">Medicamentos</option>
+           <option value="Glucometría">Glucometría</option>
+           <option value="Toma de Tensión">Toma de Tensión</option>
+           <option value="Inyectología">Inyectología</option>
+           <option value="Vacunas">Vacunas</option>
+           <option value="Farmacia">Farmacia General</option>
+           <option value="Otros">Otros Servicios</option>
+       </select>
+   </div>
+</div>
+                                <!-- Button -->
+                                <div class="col-md-12">
+                                    <div class="form-group">
+                                        <button id="singlebutton" name="singlebutton" class="new-btn-d br-2">Make An Appointment</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                        <!-- form end -->
+                    </div>
+</div>
+<div class="col-lg-6 col-md-6">
+<div class="well-block">
+                        <div class="well-title">
+                            <h2> ¿Por que tener una cita con nosotros?</h2>
+                        </div>
+                        <div class="feature-block">
+                            <div class="feature feature-blurb-text">
+                                <h4 class="feature-title">Tu salud cerca de ti</h4>
+                                <div class="feature-content">
+                                    <p>Para garantizar un servicio personalizado y eficiente, te invitamos a solicitar una cita previa en aquellos servicios que requieren atención especializada, como Glucometría, Toma de Tensión, Inyectología, Vacunación o asesoría farmacéutica personalizada. Al reservar tu cita, solo necesitas indicarnos tu nombre, correo electrónico y el servicio que deseas realizar. Nuestro equipo se comunicará contigo para confirmar el día y hora más conveniente. De esta manera evitamos esperas innecesarias y te brindamos la atención exclusiva que mereces en un ambiente cómodo, seguro y profesional.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+</div>
+</div>
+</div>
+</div>
+<!-- End Appointment -->
+<!-- Start Contact -->
+<div id="contact" class="contact-box">
+<div class="container">
+<div class="row">
+<div class="col-lg-12">
+<div class="title-box">
+<h2>Contact us</h2>
+<p>Si tienes dudas, quejas o reclamos deja tu mensaje acontinuacion y te contactaremos.</p>
+</div>
+</div>
+</div>
+<div class="row">
+
+<div class="col-lg-12 col-xs-12">
+ <div class="contact-block">
+<form id="contactForm">
+ <div class="row">
+<div class="col-md-6">
+<div class="form-group">
+<input type="text" class="form-control" id="name" name="name" placeholder="Your Name" required data-error="Please enter your name">
+<div class="help-block with-errors"></div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="form-group">
+<input type="text" placeholder="Your Email" id="email" class="form-control" name="name" required data-error="Please enter your email">
+<div class="help-block with-errors"></div>
+</div>
+</div>
+<div class="col-md-12">
+<div class="form-group">
+<input type="text" placeholder="Your number" id="number" class="form-control" name="number" required data-error="Please enter your number">
+<div class="help-block with-errors"></div>
+</div>
+</div>
+<div class="col-md-12">
+<div class="form-group">
+<textarea class="form-control" id="message" placeholder="Your Message" rows="8" data-error="Write your message" required></textarea>
+<div class="help-block with-errors"></div>
+</div>
+<div class="submit-button text-center">
+<button class="btn btn-common" id="submit" type="submit">Send Message</button>
+<div id="msgSubmit" class="h3 text-center hidden"></div>
+<div class="clearfix"></div>
+</div>
+</div>
+ </div>
+</form>
+ </div>
+</div>
+
+
+<div class="col-lg-12 col-xs-12">
+<div class="left-contact">
+<h2>Address</h2>
+<div class="media cont-line">
+<div class="media-left icon-b">
+<i class="fa fa-location-arrow" aria-hidden="true"></i>
+</div>
+<div class="media-body dit-right">
+<h4>Address</h4>
+<p>Carrera 15 #61A-24 San Antonio</p>
+</div>
+</div>
+<div class="media cont-line">
+<div class="media-left icon-b">
+<i class="fa fa-envelope" aria-hidden="true"></i>
+</div>
+<div class="media-body dit-right">
+<h4>Email</h4>
+<a href="#">Pharmae&m@gmail.com</a><br>
+</div>
+</div>
+<div class="media cont-line">
+<div class="media-left icon-b">
+<i class="fa fa-volume-control-phone" aria-hidden="true"></i>
+</div>
+<div class="media-body dit-right">
+<h4>Phone Number</h4>
+<a href="#">3203952378</a><br>
+</div>
+</div>
+</div>
+</div>
+
+
+</div>
+</div>
+</div>
+<!-- End Contact -->
+
+
+
+<!-- Start Footer -->
+<footer class="footer-box">
+<div class="container">
+<div class="row">
+<div class="col-lg-12">
+<p class="footer-company-name">All Rights Reserved. &copy; 2026 <a href="#">Pharmae&m</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- End Footer -->
+
+<!-- CARRITO DE COMPRAS -->
+<div id="cart-sidebar" class="cart-sidebar">
+   <div class="cart-header">
+       <h3>🛒 Tu Carrito</h3>
+       <span id="close-cart" style="cursor:pointer; font-size:28px;">✕</span>
+   </div>
+
+   <div id="cart-items" class="cart-items">
+       <!-- Los productos se agregan aquí con JS -->
+   </div>
+
+   <div class="cart-total">
+       <h4>Total: <span id="cart-total">$0</span></h4>
+   </div>
+
+   <div class="cart-footer">
+       <button onclick="clearCart()" class="btn btn-light">Vaciar Carrito</button>
+       <button onclick="checkout()" class="btn btn-primary">Proceder a Pagar</button>
+   </div>
+</div>
+<script>
+// Array del carrito
+let cart = [];
+
+// Función para agregar producto
+function addToCart(name, price, image) {
+    const existing = cart.find(item => item.name === name);
+
+    if (existing) {
+        existing.quantity += 1;
+    } else {
+        cart.push({ name, price, image, quantity: 1 });
+    }
+
+    updateCart();
+
+    // Mensaje corregido
+    alert(name + " agregado al carrito ✓");
+}
+
+// Actualizar carrito
+function updateCart() {
+    const cartItems = document.getElementById('cart-items');
+    const cartCount = document.getElementById('cart-count');
+    const cartTotal = document.getElementById('cart-total');
+
+    cartItems.innerHTML = '';
+    let total = 0;
+
+    cart.forEach((item, index) => {
+        total += item.price * item.quantity;
+
+        cartItems.innerHTML += `
+            <div class="cart-item">
+                <img src="${item.image}" alt="${item.name}">
+                <div>
+                    <p><strong>${item.name}</strong></p>
+                    <p>$${item.price} x ${item.quantity}</p>
+                    <button onclick="removeFromCart(${index})" style="color:red; border:none; background:none;">Eliminar</button>
+                </div>
+            </div>
+        `;
+    });
+
+    cartCount.textContent = cart.reduce((sum, item) => sum + item.quantity, 0);
+    cartTotal.textContent = '$' + total;
+}
+
+// Eliminar producto
+function removeFromCart(index) {
+    cart.splice(index, 1);
+    updateCart();
+}
+
+// Vaciar carrito
+function clearCart() {
+    if (confirm("¿Vaciar todo el carrito?")) {
+        cart = [];
+        updateCart();
+    }
+}
+
+// Abrir/Cerrar carrito
+document.getElementById('cart-icon').addEventListener('click', () => {
+    document.getElementById('cart-sidebar').classList.toggle('open');
+});
+
+document.getElementById('close-cart').addEventListener('click', () => {
+    document.getElementById('cart-sidebar').classList.remove('open');
+});
+
+// Checkout con medios de pago
+function checkout() {
+    if (cart.length === 0) {
+        alert("El carrito está vacío");
+        return;
+    }
+
+    let orderSummary = "🛒 *Pedido de Pharma E&M*\n\n";
+    let total = 0;
+
+    cart.forEach(item => {
+        orderSummary += `• ${item.name} x${item.quantity} = $${(item.price * item.quantity).toLocaleString()}\n`;
+        total += item.price * item.quantity;
+    });
+
+    orderSummary += `\n*Total: $${total.toLocaleString()}*`;
+
+    // Mostrar opciones de pago
+    const paymentHTML = `
+        <div style="padding:20px; text-align:center;">
+            <h3>🛍️ Finalizar Pedido</h3>
+            <p><strong>Total a pagar: $${total.toLocaleString()}</strong></p>
+
+            <h4 style="margin:20px 0 10px;">Elige tu método de pago:</h4>
+
+            <button onclick="selectPayment('Efectivo', '${orderSummary}')" style="width:100%; padding:12px; margin:8px 0; background:#28a745; color:white; border:none; border-radius:8px; font-size:16px;">
+                💵 Pago en Efectivo
+            </button>
+
+            <button onclick="selectPayment('Transferencia', '${orderSummary}')" style="width:100%; padding:12px; margin:8px 0; background:#007bff; color:white; border:none; border-radius:8px; font-size:16px;">
+                🏦 Transferencia Bancaria
+            </button>
+
+            <button onclick="selectPayment('Nequi', '${orderSummary}')" style="width:100%; padding:12px; margin:8px 0; background:#00AEEF; color:white; border:none; border-radius:8px; font-size:16px;">
+                📱 Nequi
+            </button>
+
+            <button onclick="selectPayment('Daviplata', '${orderSummary}')" style="width:100%; padding:12px; margin:8px 0; background:#FF6B00; color:white; border:none; border-radius:8px; font-size:16px;">
+                📱 Daviplata
+            </button>
+
+            <button onclick="selectPayment('WhatsApp', '${orderSummary}')" style="width:100%; padding:12px; margin:15px 0 8px; background:#25D366; color:white; border:none; border-radius:8px; font-size:16px;">
+                💬 Finalizar por WhatsApp
+            </button>
+        </div>
+    `;
+
+    // Reemplazar contenido del carrito temporalmente
+    document.getElementById('cart-items').innerHTML = paymentHTML;
+    document.querySelector('.cart-total').style.display = 'none';
+}
+
+function selectPayment(method, orderSummary) {
+    let message = "";
+
+    if (method === "WhatsApp") {
+        message = orderSummary + "\n\n✅ Quiero confirmar mi pedido por este medio.";
+        window.open(`https://wa.me/573203952378?text=${encodeURIComponent(message)}`, "_blank");
+    }
+    else {
+        message = `Método de pago seleccionado: *${method}*\n\n${orderSummary}\n\nPor favor confirma mi pedido.`;
+        alert(`✅ Has seleccionado pago en ${method}.\n\nTe contactaremos pronto para confirmar tu pedido.`);
+
+        // Opcional: Abrir WhatsApp automáticamente
+        if (confirm("¿Deseas confirmar el pedido por WhatsApp?")) {
+            window.open(`https://wa.me/573203952378?text=${encodeURIComponent(message)}`, "_blank");
+        }
+    }
+
+    // Limpiar carrito después de confirmar
+    setTimeout(() => {
+        cart = [];
+        updateCart();
+        document.getElementById('cart-sidebar').classList.remove('open');
+    }, 1500);
+}
+</script>
+<script>
+// Productos de la farmacia
+const products = [
+
+/* ================= PRODUCTOS VISIBLES ================= */
+
+{
+    id: 1,
+    name: "acetaminofen",
+    price: 4500,
+    image: "images/acetaminofen.png",
+    description: "Caja x 20 tabletas",
+    featured: true
+},
+
+{
+    id: 2,
+    name: "Ibuprofeno",
+    price: 6500,
+    image: "images/ibuprofeno.png",
+    description: "Alivio del dolor",
+    featured: true
+},
+
+{
+    id: 3,
+    name: "Amoxicilina",
+    price: 12000,
+    image: "images/amoxicilina.jpeg",
+    description: "Antibiótico",
+    featured: true
+},
+
+{
+    id: 4,
+    name: "Loratadina",
+    price: 8000,
+    image: "images/loratadina.png",
+    description: "Antialérgico",
+    featured: true
+},
+
+{
+    id: 5,
+    name: "Dolex Gripa",
+    price: 14000,
+    image: "images/dolexgripa.jpeg",
+    description: "Jarabe para gripe",
+    featured: true
+},
+
+{
+    id: 6,
+    name: "Shampoo Savital",
+    price: 18000,
+    image: "images/shampoosavital.jpeg",
+    description: "Cuidado capilar",
+    featured: true
+},
+
+{
+    id: 7,
+    name: "Bon Ice",
+    price: 1500,
+    image: "images/bonice.jpeg",
+    description: "Helado refrescante",
+    featured: true
+},
+
+{
+    id: 8,
+    name: "Vitamina C",
+    price: 9500,
+    image: "images/vitaminac.jpeg",
+    description: "Refuerza defensas",
+    featured: true
+},
+
+/* ================= PRODUCTOS OCULTOS ================= */
+
+{
+    id: 9,
+    name: "Diclofenaco",
+    price: 7000,
+    image: "images/diclofenaco.png",
+    description: "Antiinflamatorio",
+    featured: true
+},
+
+{
+    id: 10,
+    name: "Naproxeno",
+    price: 8500,
+    image: "images/naproxeno.jpeg",
+    description: "Dolor muscular",
+    featured: false
+},
+
+{
+    id: 11,
+    name: "Azitromicina",
+    price: 16000,
+    image: "images/azitromicina.png",
+    description: "Antibiótico",
+    featured: false
+},
+
+{
+    id: 12,
+    name: "Cetirizina",
+    price: 7500,
+    image: "images/cetirizina.jpeg",
+    description: "Alergias",
+    featured: false
+},
+
+{
+    id: 13,
+    name: "Omeprazol",
+    price: 9000,
+    image: "images/omeprazol.jpeg",
+    description: "Protector gástrico",
+    featured: false
+},
+
+{
+    id: 14,
+    name: "Losartán",
+    price: 11000,
+    image: "images/losartan.png",
+    description: "Presión arterial",
+    featured: false
+},
+
+{
+    id: 15,
+    name: "Enalapril",
+    price: 10000,
+    image: "images/enalapril.jpeg",
+    description: "Hipertensión",
+    featured: false
+},
+
+{
+    id: 16,
+    name: "Metformina",
+    price: 13000,
+    image: "images/metformina.png",
+    description: "Control diabetes",
+    featured: false
+},
+
+{
+    id: 17,
+    name: "Acetilcisteína",
+    price: 12000,
+    image: "images/acetilcisteina.png",
+    description: "Expectorante",
+    featured: false
+},
+
+{
+    id: 18,
+    name: "Ambroxol",
+    price: 9500,
+    image: "images/ambroxol.jpeg",
+    description: "Jarabe para tos",
+    featured: false
+},
+
+{
+    id: 19,
+    name: "Salbutamol",
+    price: 18000,
+    image: "images/salbutamol.jpeg",
+    description: "Inhalador",
+    featured: false
+},
+
+{
+    id: 20,
+    name: "Clotrimazol",
+    price: 8500,
+    image: "images/clotrimazol.jpeg",
+    description: "Antifúngico",
+    featured: false
+},
+
+{
+    id: 21,
+    name: "Fluconazol",
+    price: 14000,
+    image: "images/fluconazol.png",
+    description: "Infecciones",
+    featured: false
+},
+
+{
+    id: 22,
+    name: "Hidrocortisona",
+    price: 9000,
+    image: "images/hidrocortisona.png",
+    description: "Crema tópica",
+    featured: false
+},
+
+{
+    id: 23,
+    name: "Aspirina",
+    price: 6000,
+    image: "images/aspirina.jpeg",
+    description: "Dolor y fiebre",
+    featured: false
+},
+
+{
+    id: 24,
+    name: "Bisolvon",
+    price: 15000,
+    image: "images/bisolvon.jpeg",
+    description: "Jarabe expectorante",
+    featured: false
+},
+
+{
+    id: 25,
+    name: "Abrilar",
+    price: 17000,
+    image: "images/abrilar.jpeg",
+    description: "Jarabe natural",
+    featured: false
+},
+
+{
+    id: 26,
+    name: "Broxol",
+    price: 14000,
+    image: "images/broxol.jpeg",
+    description: "Jarabe bronquial",
+    featured: false
+},
+
+{
+    id: 27,
+    name: "Tussin",
+    price: 16000,
+    image: "images/tussin.jpeg",
+    description: "Jarabe para tos",
+    featured: false
+},
+
+{
+    id: 28,
+    name: "Tuxcol",
+    price: 14500,
+    image: "images/tuxcol.jpg",
+    description: "Jarabe",
+    featured: false
+},
+
+{
+    id: 29,
+    name: "Noraver",
+    price: 12000,
+    image: "images/noraver.jpg",
+    description: "Gripa",
+    featured: false
+},
+
+{
+    id: 30,
+    name: "Pax Night",
+    price: 13500,
+    image: "images/paxnight.jpg",
+    description: "Síntomas gripales",
+    featured: false
+},
+
+{
+    id: 31,
+    name: "Benadryl",
+    price: 15000,
+    image: "images/benadryl.jpg",
+    description: "Jarabe antihistamínico",
+    featured: false
+},
+
+{
+    id: 32,
+    name: "Vick Jarabe",
+    price: 16000,
+    image: "images/vick.jpg",
+    description: "Alivio de tos",
+    featured: false
+},
+
+{
+    id: 33,
+    name: "Shampoo EGO",
+    price: 28000,
+    image: "images/ego.jpg",
+    description: "Control caspa",
+    featured: false
+},
+
+{
+    id: 34,
+    name: "Head & Shoulders",
+    price: 22000,
+    image: "images/head.jpg",
+    description: "Shampoo anticaspa",
+    featured: false
+},
+
+{
+    id: 35,
+    name: "Pantene",
+    price: 24000,
+    image: "images/pantene.jpg",
+    description: "Shampoo reparación",
+    featured: false
+},
+
+{
+    id: 36,
+    name: "Minoxidil",
+    price: 45000,
+    image: "images/minoxidil.jpg",
+    description: "Crecimiento capilar",
+    featured: false
+},
+
+{
+    id: 37,
+    name: "Tío Nacho",
+    price: 26000,
+    image: "images/tionacho.jpg",
+    description: "Shampoo herbal",
+    featured: false
+},
+
+{
+    id: 38,
+    name: "Crema Sedal",
+    price: 12000,
+    image: "images/sedal.jpg",
+    description: "Crema para peinar",
+    featured: false
+},
+
+{
+    id: 39,
+    name: "Recamier",
+    price: 18000,
+    image: "images/recamier.jpg",
+    description: "Tratamiento capilar",
+    featured: false
+},
+
+{
+    id: 40,
+    name: "Acondicionador Dove",
+    price: 19000,
+    image: "images/dove.jpg",
+    description: "Suavidad capilar",
+    featured: false
+},
+
+{
+    id: 41,
+    name: "Ketoconazol",
+    price: 25000,
+    image: "images/ketoconazol.jpg",
+    description: "Shampoo medicado",
+    featured: false
+},
+
+{
+    id: 42,
+    name: "Chocorramo",
+    price: 3500,
+    image: "images/chocorramo.jpg",
+    description: "Ponqué cubierto",
+    featured: false
+},
+
+{
+    id: 43,
+    name: "Jet",
+    price: 2000,
+    image: "images/jet.jpg",
+    description: "Chocolate",
+    featured: false
+},
+
+{
+    id: 44,
+    name: "Jumbo",
+    price: 2500,
+    image: "images/jumbo.jpg",
+    description: "Chocolate",
+    featured: false
+},
+
+{
+    id: 45,
+    name: "Oreo",
+    price: 3000,
+    image: "images/oreo.jpg",
+    description: "Galletas",
+    featured: false
+},
+
+{
+    id: 46,
+    name: "Gansito",
+    price: 3500,
+    image: "images/gansito.jpg",
+    description: "Ponqué relleno",
+    featured: false
+},
+
+{
+    id: 47,
+    name: "Yogurt Alpina",
+    price: 4000,
+    image: "images/alpina.jpg",
+    description: "Bebida láctea",
+    featured: false
+},
+
+{
+    id: 48,
+    name: "Helado Popsy",
+    price: 6000,
+    image: "images/popsy.jpg",
+    description: "Helado",
+    featured: false
+},
+
+{
+    id: 49,
+    name: "Crem Helado",
+    price: 5500,
+    image: "images/cremhelado.jpg",
+    description: "Helado tradicional",
+    featured: false
+},
+
+{
+    id: 50,
+    name: "Bon Bon Bum",
+    price: 1000,
+    image: "images/bonbonbum.jpg",
+    description: "Bombón relleno",
+    featured: false
+}
+
+];
+
+
+
+// Renderizar productos
+function renderProducts() {
+    const container = document.getElementById('products-grid');
+    container.innerHTML = '';
+
+     products
+    .filter(product => product.featured)
+    .forEach(product => {
+        container.innerHTML += `
+            <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                <div class="serviceBox" style="height: 100%; text-align:center;">
+                    <img src="${product.image}" alt="${product.name}" style="width:100%; height:180px; object-fit:cover; border-radius:8px;">
+                    <h3 class="title" style="margin-top:15px;">${product.name}</h3>
+                    <p class="description">${product.description}</p>
+                    <h4 style="color:#FF6B00; margin:10px 0;">$${product.price.toLocaleString()}</h4>
+                    <button onclick="addToCart('${product.name}', ${product.price}, '${product.image}')"
+                            class="new-btn-d br-2"
+                            style="background:#1434CB; color:white; width:100%;">
+                        Agregar al Carrito
+                    </button>
+                </div>
+            </div>
+        `;
+    });
+}
+
+// Inicializar productos cuando cargue la página
+document.addEventListener('DOMContentLoaded', renderProducts);
+
+
+/* ================= BUSCAR PRODUCTOS ================= */
+
+function searchProducts() {
+
+    const search = document
+        .getElementById("product-search")
+        .value
+        .toLowerCase()
+        .trim();
+
+    /* SI EL BUSCADOR ESTÁ VACÍO */
+    if(search === "") {
+
+        renderProducts();
+        return;
+    }
+
+    /* BUSCAR EN TODOS LOS PRODUCTOS */
+    const filteredProducts = products.filter(product =>
+
+        product.name.toLowerCase().includes(search) ||
+
+        product.description.toLowerCase().includes(search)
+
+    );
+
+    renderFilteredProducts(filteredProducts);
+}
+
+/* ================= RENDER FILTRADO ================= */
+
+function renderFilteredProducts(filtered) {
+
+    const container = document.getElementById('products-grid');
+
+    container.innerHTML = '';
+
+    filtered.forEach(product => {
+
+        container.innerHTML += `
+
+            <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+
+                <div class="serviceBox" style="height:100%; text-align:center;">
+
+                    <img src="${product.image}"
+                         alt="${product.name}"
+                         style="width:100%; height:180px; object-fit:cover; border-radius:8px;">
+
+                    <h3 class="title" style="margin-top:15px;">
+                        ${product.name}
+                    </h3>
+
+                    <p class="description">
+                        ${product.description}
+                    </p>
+
+                    <h4 style="color:#FF6B00; margin:10px 0;">
+                        $${product.price.toLocaleString()}
+                    </h4>
+
+                    <!-- BOTÓN CARRITO -->
+                    <button onclick="addToCart('${product.name}', ${product.price}, '${product.image}')"
+                            class="new-btn-d br-2"
+                            style="background:#1434CB; color:white; width:100%;">
+
+                        Agregar al Carrito
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        `;
+    });
+
+    /* SI NO HAY RESULTADOS */
+
+    if(filtered.length === 0){
+
+        container.innerHTML = `
+
+            <div style="width:100%; text-align:center; padding:40px;">
+
+                <h3>No se encontraron productos</h3>
+
+            </div>
+
+        `;
+    }
+}
+
+</script>
+
+<!-- ALL JS FILES -->
+<script src="js/jquery.min.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+    <!-- ALL PLUGINS -->
+<script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/jquery.pogo-slider.min.js"></script>
+<script src="js/slider-index.js"></script>
+<script src="js/smoothscroll.js"></script>
+<script src="js/TweenMax.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/owl.carousel.min.js"></script>
+<script src="js/form-validator.min.js"></script>
+    <script src="js/contact-form-script.js"></script>
+<script src="js/isotope.min.js"></script>
+<script src="js/images-loded.min.js"></script>
+    <script src="js/custom.js"></script>
+    <!-- ================= CHATBOT FARMACIA ================= -->
+<div id="chatbot-container">
+
+    <!-- Ventana Chat -->
+    <div id="chat-window">
+
+        <div class="chat-header">
+            <div>
+              <h4>
+  <img src="images/cruzph.png"
+       style="width:20px; margin-right:5px;">
+  PharmaBot
+</h4>
+                <span>Asistente Virtual</span>
+            </div>
+
+            <span id="close-chatbot">✕</span>
+        </div>
+
+        <div class="chat-body" id="chat-body">
+
+            <div class="bot-message">
+                👋 ¡Hola! Bienvenido a Pharma E&M.
+                <br><br>
+                ¿En qué podemos ayudarte?
+            </div>
+
+            <button class="chat-option" onclick="sendOption('💊 Ver productos')">
+                💊 Ver productos
+            </button>
+
+            <button class="chat-option" onclick="sendOption('📍 Horarios')">
+                📍 Horarios
+            </button>
+
+            <button class="chat-option" onclick="sendOption('🚚 Domicilios')">
+                🚚 Domicilios
+            </button>
+
+            <button class="chat-option" onclick="sendOption('📞 Contactar asesor')">
+                📞 Contactar asesor
+            </button>
+
+        </div>
+    </div>
+
+    <!-- Botón flotante -->
+    <div id="chatbot-button">
+    <i class="fa fa-headphones"></i>
+</div>
+
+</div>
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+<a href="https://wa.me/573203952378?text=Hola,%20quiero%20más%20información"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener">
+    <i class="fa fa-whatsapp"></i>
+</a>
+<script>
+
+/* Abrir Chat */
+document.getElementById("chatbot-button").addEventListener("click", function () {
+    document.getElementById("chat-window").style.display = "flex";
+});
+
+/* Cerrar Chat */
+document.getElementById("close-chatbot").addEventListener("click", function () {
+    document.getElementById("chat-window").style.display = "none";
+});
+
+/* Opciones del chatbot */
+function sendOption(option) {
+
+    const body = document.getElementById("chat-body");
+
+    body.innerHTML += `
+        <div style="text-align:right; margin-bottom:10px;">
+            <div style="
+                background:#1434CB;
+                color:white;
+                display:inline-block;
+                padding:10px;
+                border-radius:10px;
+                max-width:80%;">
+                ${option}
+            </div>
+        </div>
+    `;
+
+    let response = "";
+
+    if(option.includes("productos")) {
+        response = "💊 Contamos con medicamentos, jarabes, vitaminas y productos de cuidado personal.";
+    }
+
+    else if(option.includes("Horarios")) {
+        response = "🕒 Nuestro horario es de Lunes a Sábado de 8:00am a 9:00pm.";
+    }
+
+    else if(option.includes("Domicilios")) {
+        response = "🚚 Sí manejamos domicilios en el sector.";
+    }
+
+    else if(option.includes("asesor")) {
+        response = `
+            📞 Serás redirigido a WhatsApp.
+            <br><br>
+            <a href="https://wa.me/573203952378" target="_blank"
+               style="color:#1434CB; font-weight:bold;">
+               Abrir WhatsApp
+            </a>
+        `;
+    }
+
+    setTimeout(() => {
+        body.innerHTML += `
+            <div class="bot-message">
+                ${response}
+            </div>
+        `;
+
+        body.scrollTop = body.scrollHeight;
+
+    }, 500);
+}
+
+</script>
+<script>
+
+/* ================= MODO OSCURO ================= */
+
+const darkModeToggle = document.getElementById("dark-mode-toggle");
+
+/* Verificar si ya estaba activado */
+if(localStorage.getItem("darkMode") === "enabled") {
+    document.body.classList.add("dark-mode");
+    darkModeToggle.innerHTML = "☀️";
+}
+
+darkModeToggle.addEventListener("click", () => {
+
+    document.body.classList.toggle("dark-mode");
+
+    /* Guardar preferencia */
+    if(document.body.classList.contains("dark-mode")) {
+
+        localStorage.setItem("darkMode", "enabled");
+        darkModeToggle.innerHTML = "☀️";
+
+    } else {
+
+        localStorage.setItem("darkMode", "disabled");
+        darkModeToggle.innerHTML = "🌙";
+    }
+});
+
+</script>
+</body>
+</html>
